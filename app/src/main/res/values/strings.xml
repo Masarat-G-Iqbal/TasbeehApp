@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">pilot</string>
+    <string name="count_display">Display</string>
+    <string name="add_button">Add</string>
+    <string name="minus_button">Minus</string>
+    <string name="add_note">Add Note</string>
+    <string name="reset_button">Reset</string>
+    <string name="note_display">Note: This is a message.</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_note">Note Log</string>
+    <string name="tab_settings">Settings</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>#
+    <string name="tvSett">Settings</string>
+    <string name="tvNote">Note</string>
+    <string name="tvCount">Count</string>
+    <string name="tvDateTime">2025-01-01 00:00</string>
+    <string name="note_text">Note text</string>
+    <string name="count_text">Count: 0</string>
+    <string name="dateTime_text">2025-08-10 14:55</string>
+    <string name="Dark_theme">Dark Theme</string>
+    <string name="Light_theme">Light Theme</string>
+    <string name="tv_theme">Theme</string>
+    <string name="Notify_hide">Hide Notification</string>
+    <string name="Notify_Show">Notify</string>
+    <string name="tv_Notification">Notification</string>
+    <string name="Sound">Sound</string>
+    <string name="tv_Sound">Sound</string>
+    <string name="silence">Silence</string>
+    <string name="Vibrate">Vibrate</string>
+    <string name="tv_Vibrate">Vibrate</string>
+    <string name="notify_Msg">Counter incremented to</string>
+</resources>

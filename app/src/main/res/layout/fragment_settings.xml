@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".Settings">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/settings_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tvSett"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:paddingBottom="16dp"/>
+
+    <!-- Dark/Light Theme -->
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/sw_compact_theme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tv_theme"
+        android:checked="false"
+        app:useMaterialThemeColors="true"
+        android:paddingVertical="12dp"/>
+
+    <!-- Notifications -->
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/sw_compact_notify"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tv_Notification"
+        android:checked="true"
+        app:useMaterialThemeColors="true"
+        android:paddingVertical="12dp"/>
+
+    <!-- Sound -->
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/sw_compact_sound"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tv_Sound"
+        android:checked="true"
+        app:useMaterialThemeColors="true"
+        android:paddingVertical="12dp"/>
+
+    <!-- Vibrate -->
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/sw_compact_vibrate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tv_Vibrate"
+        android:checked="true"
+        app:useMaterialThemeColors="true"
+        android:paddingVertical="12dp"/>
+
+</LinearLayout>

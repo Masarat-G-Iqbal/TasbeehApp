@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Pilot" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="colorPrimary">@color/deep_purple</item>
+        <item name="colorSecondary">@color/coral</item>
+        <item name="background">@color/light_lavender</item>
+        <item name="android:textColor">@color/navy</item>
+        <item name="tabIndicatorColor">@color/coral</item>
+        <item name="tabSelectedTextColor">@color/tab_Selected_Text_Color_night</item>
+        <item name="tabTextColor">@color/emerald_green</item>
+    </style>
+    <style name="Widget.App.AddButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/charcoal_grey</item>
+        <item name="android:textColor">"@color/emerald_green"</item>
+    </style>
+
+    <style name="Widget.App.MinusButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/charcoal_grey</item>
+        <item name="android:textColor">@color/soft_gold</item>
+    </style>
+
+
+       </resources>
